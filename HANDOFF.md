@@ -43,3 +43,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 |---|---|---|---|
 | 2026-12-01 | B | Prévia da Mourão Advocacia | fim da tarefa |
 | 2026-12-01 | B | Opção 2 da Mourão (mourao2) com WhatsApp | fim da tarefa |
+| 2026-12-01 | B | mourao2: seção de medicamentos refeita (fotos dos remédios + WhatsApp) | fim da tarefa |
