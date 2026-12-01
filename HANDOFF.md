@@ -17,17 +17,18 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] Karolina Carrijo (advogada da saúde)
 - [x] Dra Layllah Aires (ortodontista)
 - [x] Mourão Advocacia: prévia com destaque na nova área de assessoria para empresas
-- [ ] Mourão Advocacia: aplicar as respostas do cliente (WhatsApp, OAB, serviços)  ← PRÓXIMA
+- [x] Mourão Advocacia: opção 2 (`mourao2/`) com WhatsApp +55 61 9258-8450 em todos os botões
+- [ ] Mourão Advocacia: aplicar a escolha e as respostas do cliente (OAB, serviços)  ← PRÓXIMA
 
 ## Próximo passo exato
-Quando o Frank trouxer as respostas da Mourão Advocacia: trocar `CONTATO` e `OAB` no topo de
-`fnkSites/Advogados/Mourao Advocacia/build.py`, ajustar textos em `src/index.html`, rodar `python build.py`,
+Quando o Frank trouxer as respostas da Mourão Advocacia: trocar `OAB` (e o que mais vier) no topo do `build.py` da opção escolhida:
+`fnkSites/Advogados/Mourao Advocacia/` (opção 1, link mourao-advocacia) ou `Mourao Advocacia 2/` (opção 2, link mourao2), ajustar textos em `src/index.html`, rodar `python build.py`,
 e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/CLIENTES.md`, seção 4.
 
 ## Decisões tomadas (não reabrir)
 - Prévia em GitHub Pages com noindex; domínio só depois da aprovação.
 - Mourão: sem fotos de pacientes (crianças); só os primeiros nomes que o próprio escritório publicou.
-- Mourão: sem WhatsApp por enquanto; botões abrem o Direct do Instagram (ig.me/m/mourao_adv).
+- Mourão: duas opções para o cliente. Opção 1 = Direct do Instagram (não mexer, já enviada); opção 2 = WhatsApp em tudo.
 
 ## Armadilhas / o que já deu errado
 - As pastas dos clientes (`fnkSites/<Ramo>/...`) e o `CLIENTES.md` NÃO estão no git; só a saída gerada fica aqui.
@@ -41,3 +42,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | Data/hora | Conta | O que fez | Parou por |
 |---|---|---|---|
 | 2026-12-01 | B | Prévia da Mourão Advocacia | fim da tarefa |
+| 2026-12-01 | B | Opção 2 da Mourão (mourao2) com WhatsApp | fim da tarefa |
