@@ -4,7 +4,7 @@
 > Quem chega: leia isto inteiro + `git log -10 --oneline` antes de mexer em qualquer coisa.
 
 ## Status
-- Última conta: não informada (variável CLAUDE_CONTA vazia)
+- Última conta: B
 - Atualizado em: 2026-12-01
 - Branch: main
 - Estado: ETAPA-CONCLUÍDA
@@ -40,4 +40,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 ## Registro de turnos
 | Data/hora | Conta | O que fez | Parou por |
 |---|---|---|---|
-| 2026-12-01 | ? | Prévia da Mourão Advocacia | fim da tarefa |
+| 2026-12-01 | B | Prévia da Mourão Advocacia | fim da tarefa |
