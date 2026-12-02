@@ -455,6 +455,98 @@ body{background:#fff}
 @media (min-width:600px){.hero-actions.duas{grid-template-columns:1fr 1fr}}
 .insta .cards img{height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
 .insta .cards .logo-card img{object-fit:contain;object-position:center;background:#fff;border:1px solid var(--line)}
+
+/* ============ PORTAL DUPLO: AS DUAS ÁREAS NO TOPO ============ */
+.portal{padding:22px 0 54px}
+.portal-head{text-align:center}
+.portal-head .kicker{justify-content:center}
+.portal-head .kicker::after{content:"";width:34px;height:1px;background:var(--gold)}
+.portal h1{font-size:clamp(38px,10vw,72px);max-width:none;margin:14px auto 0}
+.portal-sub{font-size:15px;color:var(--muted);max-width:30rem;margin:12px auto 0;line-height:1.5}
+.portas{display:grid;margin-top:26px}
+.porta{position:relative;display:flex;flex-direction:column;padding:22px 20px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.p-pac{background:#fbf6ee}
+.porta-topo{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.porta-tag{display:flex;align-items:center;gap:10px;font:600 11.5px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d)}
+.porta-tag span{font:italic 500 20px/1 var(--serif);letter-spacing:0;color:var(--ink)}
+.porta-ico{width:34px;height:34px;flex:none;fill:none;stroke:var(--gold-d);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-top:-6px;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.porta h2{font-size:clamp(25px,6.6vw,40px);line-height:1.12;margin-top:12px;max-width:17ch;color:var(--ink)}
+.porta h2 em{font-style:italic;color:var(--brown)}
+.porta-lista{font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+.porta-lista i{font-style:normal;color:var(--gold)}
+.porta-acoes{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.porta-acoes .btn{width:100%;min-height:54px;padding:15px 18px;white-space:nowrap}
+.porta-link{align-self:center;display:inline-flex;white-space:nowrap;align-items:center;gap:8px;font:600 14px/1 var(--sans);color:var(--ink);text-decoration:none;padding:6px 2px;border-bottom:1px solid var(--line);transition:border-color .25s,gap .25s}
+.porta-link i{font-style:normal;color:var(--gold-d)}
+.porta-link:hover{border-color:var(--gold);gap:12px}
+.porta-pe{display:none;font-size:13px;color:var(--muted);margin-top:auto;padding-top:22px}
+.dobra{display:flex;align-items:center;gap:12px;height:44px}
+.dobra::before,.dobra::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.dobra::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.dobra span{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 8px 20px -12px rgba(43,32,24,.4)}
+.dobra svg{width:17px;height:19px}
+/* atalho fixo: sempre dá para pular para a outra área */
+.atalhos{position:sticky;top:54px;z-index:45;height:0;display:flex;justify-content:center;align-items:flex-start;pointer-events:none}
+.atalhos div{display:flex;gap:4px;padding:4px;transform:translateY(-50%);background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;box-shadow:0 14px 30px -18px rgba(43,32,24,.45);pointer-events:auto}
+.atalhos a{font:600 12.5px/1 var(--sans);letter-spacing:.06em;color:var(--ink);text-decoration:none;padding:10px 16px;border-radius:999px;transition:background .25s,color .25s}
+.atalhos a:hover{background:var(--ink);color:#fff}
+#areas,#saude{scroll-margin-top:40px}
+.mini{top:84px}
+/* barra do celular dividida em duas */
+.barra{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
+.barra a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px;border-radius:999px;text-decoration:none;font:600 14px/1 var(--sans)}
+.barra span{font-size:14px;line-height:1}
+.barra .b-emp{color:var(--esp);background:linear-gradient(100deg,#d6a94f,var(--gold-l) 50%,#d1a147)}
+.barra .b-pac{color:#fff;background:var(--ink)}
+.barra .b-pac .wa{color:var(--gold-l)}
+@media (min-width:600px){
+  .porta{padding:30px 30px 28px}
+  .porta-acoes{flex-direction:row;align-items:center;gap:22px}
+  .porta-acoes .btn{width:auto}
+  .porta-pe{display:block}
+}
+@media (min-width:860px){
+  .barra{display:none}
+  .portal{padding:30px 0 92px}
+  .portal-sub{font-size:17px}
+  .portas{display:flex;margin-top:46px;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 50px 90px -60px rgba(43,32,24,.5)}
+  .porta{flex:1 1 0;min-width:0;border:0;border-radius:0;padding:46px 48px 40px;min-height:420px;transition:flex-grow .8s cubic-bezier(.2,.8,.2,1)}
+  .porta > *{transition:opacity .5s}
+  .porta h2{font-size:clamp(32px,3.3vw,44px);margin-top:26px}
+  .porta-lista{font-size:15px;margin-top:16px}
+  .porta-acoes{margin-top:30px}
+  .porta-ico{width:46px;height:46px}
+  .portas:has(.porta:hover,.porta:focus-within) .porta:is(:hover,:focus-within){flex-grow:1.22}
+  .portas:has(.porta:hover,.porta:focus-within) .porta:not(:hover,:focus-within) > *{opacity:.5}
+  .porta:hover .porta-ico,.porta:focus-within .porta-ico{transform:translateY(-4px) rotate(-6deg)}
+  .dobra{flex:0 0 1px;height:auto;position:relative;gap:0;background:linear-gradient(transparent,var(--gold) 25%,var(--gold) 75%,transparent)}
+  .dobra::before,.dobra::after{display:none}
+  .dobra span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;z-index:2;box-shadow:0 16px 36px -18px rgba(43,32,24,.5)}
+  .dobra svg{width:32px;height:36px}
+  .atalhos{top:58px}
+}
+@media (max-width:599px){
+  .portal{padding:14px 0 40px}
+  .portal-head .kicker{font-size:11px;letter-spacing:.2em}
+  .portal-head .kicker::before,.portal-head .kicker::after{width:22px}
+  .portal h1{font-size:clamp(32px,9vw,40px);margin-top:10px}
+  .portal-sub{display:none}
+  .portas{margin-top:20px}
+  .porta{padding:18px 18px 18px}
+  .porta h2{font-size:23px;margin-top:8px;max-width:none}
+  .porta-lista{font-size:12.5px;margin-top:6px}
+  .porta-acoes{margin-top:14px}
+  .porta-acoes .btn{min-height:50px;padding:13px 16px}
+  .porta-link{display:none}
+  .porta-ico{width:30px;height:30px}
+  .dobra{height:34px}
+  .dobra span{width:32px;height:32px}
+  .dobra svg{width:14px;height:16px}
+}
+.barra{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s}
+.portas-visiveis .barra,.portas-visiveis .flutua{transform:translateY(140%);opacity:0;pointer-events:none}
+.flutua{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s}
+@media (prefers-reduced-motion:reduce){.porta,.porta > *,.porta-ico{transition:none}}
 </style>
 </head>
 <body>
@@ -487,27 +579,48 @@ body{background:#fff}
       <a class="top-cta" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Fale conosco</span></a>
     </nav>
 
-    <div class="hero-grid">
-      <div>
+    <div class="portal">
+      <div class="portal-head">
         <p class="kicker surge-in">Mourão Advocacia · Brasília</p>
-        <h1 class="surge-in d1">Segurança jurídica para a sua empresa <em class="gold-text">crescer.</em></h1>
-        <p class="hero-lead surge-in d2">Contratos, sociedade, marca, licitações e cobrança. <strong>Acompanhamos a rotina jurídica da empresa</strong> para que o risco apareça cedo, antes de virar processo.</p>
-        <div class="hero-actions duas surge-in d3">
-          <a class="btn btn-gold" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Assessoria para empresas</span></a>
-          <a class="btn btn-escuro" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Ajuda com medicamentos</span></a>
-        </div>
-        <div class="frentes surge-in d4">
-          <a href="#areas"><b>Assessoria de empresas</b><span>Contratos, sociedade, marca, licitações e cobrança.</span><i aria-hidden="true">→</i></a>
-          <a href="#saude"><b>Direito à Saúde</b><span>Medicamentos de alto custo. Pioneiros no Skyclarys e no Givinostat.</span><i aria-hidden="true">→</i></a>
-        </div>
+        <h1 class="surge-in d1">Dois caminhos, <em class="gold-text">o mesmo cuidado.</em></h1>
+        <p class="portal-sub surge-in d2">Escolha por onde começar. Nos dois, quem cuida de você é a Dra. Priscila Mourão.</p>
       </div>
-      <svg class="hero-mono" viewBox="0 0 530 600" aria-hidden="true">
-        <use href="#m" fill="url(#ouro)"/>
-        <use class="brilho" href="#m" fill="url(#reflexo)"/>
-      </svg>
+
+      <div class="portas surge-in d3">
+        <article class="porta p-emp" aria-labelledby="porta-emp">
+          <div class="porta-topo">
+            <p class="porta-tag"><span>01</span>Para empresas</p>
+            <svg class="porta-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18 24 7l18 11M9 18h30M12 22v14M20 22v14M28 22v14M36 22v14M6 40h36"/></svg>
+          </div>
+          <h2 id="porta-emp">Assessoria jurídica para a sua empresa <em>crescer com segurança.</em></h2>
+          <p class="porta-lista">Contratos <i>·</i> Sociedade <i>·</i> Marca <i>·</i> Licitações <i>·</i> Cobrança</p>
+          <div class="porta-acoes">
+            <a class="btn btn-gold" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Falar sobre minha empresa</span></a>
+            <a class="porta-link" href="#areas">Ver serviços <i aria-hidden="true">→</i></a>
+          </div>
+          <p class="porta-pe">Atendimento presencial em Brasília e online para todo o país.</p>
+        </article>
+
+        <div class="dobra" aria-hidden="true"><span><svg viewBox="0 0 530 600"><use href="#m" fill="url(#ouro)"/><use class="brilho" href="#m" fill="url(#reflexo)"/></svg></span></div>
+
+        <article class="porta p-pac" aria-labelledby="porta-pac">
+          <div class="porta-topo">
+            <p class="porta-tag"><span>02</span>Para pacientes e famílias</p>
+            <svg class="porta-ico" viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-40 24 24)"><rect x="7" y="17" width="34" height="14" rx="7"/><path d="M24 17v14"/></g><path d="M38 6v6M35 9h6"/></svg>
+          </div>
+          <h2 id="porta-pac">Medicamentos de alto custo, <em>do pedido até a sua casa.</em></h2>
+          <p class="porta-lista">Plano de saúde <i>·</i> SUS <i>·</i> Doenças raras</p>
+          <div class="porta-acoes">
+            <a class="btn btn-escuro" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Falar sobre um medicamento</span></a>
+            <a class="porta-link" href="#saude">Como funciona <i aria-hidden="true">→</i></a>
+          </div>
+          <p class="porta-pe">Pioneiros no Skyclarys e no Givinostat.</p>
+        </article>
+      </div>
     </div>
   </div>
 </header>
+<nav class="atalhos" aria-label="Atalhos"><div><a href="#areas">Empresas</a><a href="#saude">Medicamentos</a></div></nav>
 
 <main>
 <section class="diag" id="diagnostico" data-wa="5561992588450" aria-labelledby="diag-titulo">
@@ -834,7 +947,7 @@ body{background:#fff}
   </div>
 </footer>
 
-<a class="barra" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><span><b>Assessoria para empresas</b>Resposta pelo WhatsApp</span><i><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Conversar</i></a>
+<nav class="barra" aria-label="Fale pelo WhatsApp"><a class="b-emp" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Empresas</span></a><a class="b-pac" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Medicamentos</span></a></nav>
 <a class="flutua" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Fale conosco</span></a>
 <script>
 (function () {
@@ -901,6 +1014,10 @@ body{background:#fff}
   med.addEventListener('input', atualizaPac);
 })();
 
+</script>
+<script>
+(function(){var p=document.querySelector('.portas');if(!p||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(e){document.body.classList.toggle('portas-visiveis',e[0].isIntersecting)},{rootMargin:'0px 0px -35% 0px'}).observe(p);})();
 </script>
 </body>
 </html>

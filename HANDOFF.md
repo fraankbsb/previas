@@ -20,6 +20,7 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] Mourão Advocacia: opção 2 (`mourao2/`) com WhatsApp +55 61 9258-8450 em todos os botões
 - [x] Mourão Advocacia: opção 3 (`mourao3/`) = modelo branco da cliente + Direito à Saúde
 - [x] mourao3: diagnóstico de 1 minuto (empresa e paciente) e links conferidos
+- [x] mourao3: topo virou "portal duplo" (empresas e medicamentos lado a lado, mesmo peso), atalho fixo e barra dupla no celular
 - [ ] Mourão Advocacia: aplicar o próximo feedback na opção escolhida  ← PRÓXIMA
 
 ## Próximo passo exato
@@ -31,11 +32,13 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 - Prévia em GitHub Pages com noindex; domínio só depois da aprovação.
 - Mourão: sem fotos de pacientes (crianças); só os primeiros nomes que o próprio escritório publicou.
 - Mourão: opção 3 segue a paleta branca que a cliente escolheu; a saúde nunca sai do site (pedido dela).
+- mourao3: as duas áreas (empresas e medicamentos) têm SEMPRE o mesmo peso visual e aparecem juntas na primeira tela, no celular e no computador (pedido da cliente).
 - Mourão: duas opções para o cliente. Opção 1 = Direct do Instagram (não mexer, já enviada); opção 2 = WhatsApp em tudo.
 
 ## Armadilhas / o que já deu errado
 - As pastas dos clientes (`fnkSites/<Ramo>/...`) e o `CLIENTES.md` NÃO estão no git; só a saída gerada fica aqui.
 - O Instagram sem login não mostra o link da bio nem a API de perfil.
+- mourao3: a barra do celular e o botão flutuante somem enquanto as portas do topo estão na tela (IntersectionObserver). Com o painel do navegador oculto o observer não atualiza: testar com rolagem real + screenshot.
 
 ## Comandos úteis
 - Gerar: `python build.py` dentro da pasta do cliente
@@ -50,3 +53,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | Opção 3 da Mourão (mourao3): modelo da cliente + saúde | fim da tarefa |
 | 2026-12-02 | B | mourao3: diagnóstico de 1 minuto + cartões ligados aos posts reais do @mouraoassessoriaadv | fim da tarefa |
 | 2026-12-02 | B | mourao3: topo com 2 botões iguais (empresas / medicamentos), sem o link de 1 minuto | fim da tarefa |
+| 2026-12-02 | B | mourao3: topo "portal duplo" com as duas áreas em destaque igual + atalho fixo + barra dupla | fim da tarefa |
