@@ -26,9 +26,9 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [ ] Mourão Advocacia: AGUARDAR a cliente aprovar e responder as pendências (CLIENTES.md seção 4). Não mexer até o Frank trazer a resposta  ← PRÓXIMA
 
 ## Próximo passo exato
-Quando o Frank trouxer as respostas da Mourão Advocacia: trocar `OAB` (e o que mais vier) no topo do `build.py` da opção escolhida:
-`fnkSites/Advogados/Mourao Advocacia/` (opção 1, link mourao-advocacia) ou `Mourao Advocacia 2/` (opção 2, link mourao2) ou `Mourao Advocacia 3/` (opção 3, link mourao3: a mais recente, feita a partir do modelo da cliente), ajustar textos em `src/index.html`, rodar `python build.py`,
-e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/CLIENTES.md`, seção 4.
+Mourão: AGUARDAR a cliente aprovar a opção 3 e responder as pendências (`fnkSites/CLIENTES.md`, seção 4). Não mexer até o Frank trazer a resposta.
+Quando vier: ajustar `fnkSites/Advogados/Mourao Advocacia 3/src/index.html` (e o topo do `build.py`), rodar `python build.py` e dar commit + push aqui em `previas`.
+Na aprovação final: `PREVIA: False` no `build.py` (tira a faixa e o noindex) e publicar no domínio dela.
 
 ## Decisões tomadas (não reabrir)
 - Prévia em GitHub Pages com noindex; domínio só depois da aprovação.
@@ -36,17 +36,19 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 - Mourão: opção 3 segue a paleta branca que a cliente escolheu; a saúde nunca sai do site (pedido dela).
 - mourao3: as duas áreas (empresas e medicamentos) têm SEMPRE o mesmo peso visual e aparecem juntas na primeira tela, no celular e no computador (pedido da cliente).
 - Mourão: a cliente ESCOLHEU A OPÇÃO 3 (mourao3, pasta `Mourao Advocacia 3`) em 02/12/2026. Daqui em diante, só mexer nela.
+- Mourão: opções 1 e 2 tiradas do ar (pastas `mourao-advocacia/` e `mourao2/` removidas daqui; voltam pelo histórico do git). Os fontes foram para `fnkSites/Advogados/_arquivo/`.
 - Mourão: duas opções para o cliente. Opção 1 = Direct do Instagram (não mexer, já enviada); opção 2 = WhatsApp em tudo.
 
 ## Armadilhas / o que já deu errado
 - As pastas dos clientes (`fnkSites/<Ramo>/...`) e o `CLIENTES.md` NÃO estão no git; só a saída gerada fica aqui.
 - O Instagram sem login não mostra o link da bio nem a API de perfil.
+- NÃO rodar o `build.py` das pastas em `Advogados/_arquivo/`: ele recria `previas/mourao-advocacia` ou `previas/mourao2` e põe a opção antiga no ar de novo.
 - mourao3: cada seção tem `data-sec="emp"` ou `data-sec="pac"`; seção nova PRECISA desse atributo, senão some antes da escolha (main fica escondido até escolher). A ordem de cada lado é por CSS `order` (bloco ESCOLHA no fim do <style>). Links diretos: `#empresa` e `#paciente`. Sem JS tudo aparece.
 - mourao3: a barra do celular e o botão flutuante somem enquanto as portas do topo estão na tela (IntersectionObserver). Com o painel do navegador oculto o observer não atualiza: testar com rolagem real + screenshot.
 
 ## Comandos úteis
 - Gerar: `python build.py` dentro da pasta do cliente
-- Ver no navegador: configuração do cliente em `fnkSites/.claude/launch.json` (ex.: "mourao-advocacia", porta 4325)
+- Ver no navegador: configuração do cliente em `fnkSites/.claude/launch.json` (ex.: "mourao3", porta 4327)
 
 ## Registro de turnos
 | Data/hora | Conta | O que fez | Parou por |
@@ -63,3 +65,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | mourao3: tirou "Brasília" do topo; rodapé com os 2 Instagrams (empresas e medicamentos) | fim da tarefa |
 | 2026-12-02 | B | mourao2: WhatsApp corrigido para (61) 99258-8450 (estava sem o 9). Pendências da cliente e aprovação: AGUARDANDO | fim da tarefa |
 | 2026-12-02 | B | Mourão: cliente escolheu a opção 3 (mourao3); opções 1 e 2 deixam de ser trabalhadas | fim da tarefa |
+| 2026-12-02 | B | Mourão: opções 1 e 2 tiradas do ar e guardadas em Advogados/_arquivo; só a mourao3 continua | fim da tarefa |
