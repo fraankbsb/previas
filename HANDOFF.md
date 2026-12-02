@@ -49,3 +49,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-01 | B | mourao2: seção de medicamentos refeita (fotos dos remédios + WhatsApp) | fim da tarefa |
 | 2026-12-02 | B | Opção 3 da Mourão (mourao3): modelo da cliente + saúde | fim da tarefa |
 | 2026-12-02 | B | mourao3: diagnóstico de 1 minuto + cartões ligados aos posts reais do @mouraoassessoriaadv | fim da tarefa |
+| 2026-12-02 | B | mourao3: topo com 2 botões iguais (empresas / medicamentos), sem o link de 1 minuto | fim da tarefa |
