@@ -22,7 +22,8 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] mourao3: diagnóstico de 1 minuto (empresa e paciente) e links conferidos
 - [x] mourao3: topo virou "portal duplo" (empresas e medicamentos lado a lado, mesmo peso), atalho fixo e barra dupla no celular
 - [x] mourao3: "escolha o seu caminho": o site abre só com as duas portas; ao escolher, aparece só o conteúdo daquele público
-- [ ] Mourão Advocacia: aplicar o próximo feedback na opção escolhida  ← PRÓXIMA
+- [x] mourao2: WhatsApp com o 9 (5561992588450)
+- [ ] Mourão Advocacia: AGUARDAR a cliente aprovar e responder as pendências (CLIENTES.md seção 4). Não mexer até o Frank trazer a resposta  ← PRÓXIMA
 
 ## Próximo passo exato
 Quando o Frank trouxer as respostas da Mourão Advocacia: trocar `OAB` (e o que mais vier) no topo do `build.py` da opção escolhida:
@@ -59,3 +60,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | mourao3: frase do topo falando como "nós" (sem citar a Dra. Priscila) | fim da tarefa |
 | 2026-12-02 | B | mourao3: site abre só com as duas portas; a escolha mostra só o conteúdo de empresa ou de paciente | fim da tarefa |
 | 2026-12-02 | B | mourao3: tirou "Brasília" do topo; rodapé com os 2 Instagrams (empresas e medicamentos) | fim da tarefa |
+| 2026-12-02 | B | mourao2: WhatsApp corrigido para (61) 99258-8450 (estava sem o 9). Pendências da cliente e aprovação: AGUARDANDO | fim da tarefa |
