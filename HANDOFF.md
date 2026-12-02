@@ -58,3 +58,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | mourao3: topo "portal duplo" com as duas áreas em destaque igual + atalho fixo + barra dupla | fim da tarefa |
 | 2026-12-02 | B | mourao3: frase do topo falando como "nós" (sem citar a Dra. Priscila) | fim da tarefa |
 | 2026-12-02 | B | mourao3: site abre só com as duas portas; a escolha mostra só o conteúdo de empresa ou de paciente | fim da tarefa |
+| 2026-12-02 | B | mourao3: tirou "Brasília" do topo; rodapé com os 2 Instagrams (empresas e medicamentos) | fim da tarefa |
