@@ -5,7 +5,7 @@
 
 ## Status
 - Última conta: B
-- Atualizado em: 2026-12-01
+- Atualizado em: 2026-12-02
 - Branch: main
 - Estado: ETAPA-CONCLUÍDA
 
@@ -18,16 +18,18 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] Dra Layllah Aires (ortodontista)
 - [x] Mourão Advocacia: prévia com destaque na nova área de assessoria para empresas
 - [x] Mourão Advocacia: opção 2 (`mourao2/`) com WhatsApp +55 61 9258-8450 em todos os botões
-- [ ] Mourão Advocacia: aplicar a escolha e as respostas do cliente (OAB, serviços)  ← PRÓXIMA
+- [x] Mourão Advocacia: opção 3 (`mourao3/`) = modelo branco da cliente + Direito à Saúde
+- [ ] Mourão Advocacia: aplicar o próximo feedback na opção escolhida  ← PRÓXIMA
 
 ## Próximo passo exato
 Quando o Frank trouxer as respostas da Mourão Advocacia: trocar `OAB` (e o que mais vier) no topo do `build.py` da opção escolhida:
-`fnkSites/Advogados/Mourao Advocacia/` (opção 1, link mourao-advocacia) ou `Mourao Advocacia 2/` (opção 2, link mourao2), ajustar textos em `src/index.html`, rodar `python build.py`,
+`fnkSites/Advogados/Mourao Advocacia/` (opção 1, link mourao-advocacia) ou `Mourao Advocacia 2/` (opção 2, link mourao2) ou `Mourao Advocacia 3/` (opção 3, link mourao3: a mais recente, feita a partir do modelo da cliente), ajustar textos em `src/index.html`, rodar `python build.py`,
 e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/CLIENTES.md`, seção 4.
 
 ## Decisões tomadas (não reabrir)
 - Prévia em GitHub Pages com noindex; domínio só depois da aprovação.
 - Mourão: sem fotos de pacientes (crianças); só os primeiros nomes que o próprio escritório publicou.
+- Mourão: opção 3 segue a paleta branca que a cliente escolheu; a saúde nunca sai do site (pedido dela).
 - Mourão: duas opções para o cliente. Opção 1 = Direct do Instagram (não mexer, já enviada); opção 2 = WhatsApp em tudo.
 
 ## Armadilhas / o que já deu errado
@@ -44,3 +46,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-01 | B | Prévia da Mourão Advocacia | fim da tarefa |
 | 2026-12-01 | B | Opção 2 da Mourão (mourao2) com WhatsApp | fim da tarefa |
 | 2026-12-01 | B | mourao2: seção de medicamentos refeita (fotos dos remédios + WhatsApp) | fim da tarefa |
+| 2026-12-02 | B | Opção 3 da Mourão (mourao3): modelo da cliente + saúde | fim da tarefa |
