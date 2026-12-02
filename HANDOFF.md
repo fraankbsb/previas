@@ -19,6 +19,7 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] Mourão Advocacia: prévia com destaque na nova área de assessoria para empresas
 - [x] Mourão Advocacia: opção 2 (`mourao2/`) com WhatsApp +55 61 9258-8450 em todos os botões
 - [x] Mourão Advocacia: opção 3 (`mourao3/`) = modelo branco da cliente + Direito à Saúde
+- [x] mourao3: diagnóstico de 1 minuto (empresa e paciente) e links conferidos
 - [ ] Mourão Advocacia: aplicar o próximo feedback na opção escolhida  ← PRÓXIMA
 
 ## Próximo passo exato
@@ -47,3 +48,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-01 | B | Opção 2 da Mourão (mourao2) com WhatsApp | fim da tarefa |
 | 2026-12-01 | B | mourao2: seção de medicamentos refeita (fotos dos remédios + WhatsApp) | fim da tarefa |
 | 2026-12-02 | B | Opção 3 da Mourão (mourao3): modelo da cliente + saúde | fim da tarefa |
+| 2026-12-02 | B | mourao3: diagnóstico de 1 minuto + cartões ligados aos posts reais do @mouraoassessoriaadv | fim da tarefa |
