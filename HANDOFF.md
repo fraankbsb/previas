@@ -35,6 +35,7 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 - Mourão: sem fotos de pacientes (crianças); só os primeiros nomes que o próprio escritório publicou.
 - Mourão: opção 3 segue a paleta branca que a cliente escolheu; a saúde nunca sai do site (pedido dela).
 - mourao3: as duas áreas (empresas e medicamentos) têm SEMPRE o mesmo peso visual e aparecem juntas na primeira tela, no celular e no computador (pedido da cliente).
+- Mourão: a cliente ESCOLHEU A OPÇÃO 3 (mourao3, pasta `Mourao Advocacia 3`) em 02/12/2026. Daqui em diante, só mexer nela.
 - Mourão: duas opções para o cliente. Opção 1 = Direct do Instagram (não mexer, já enviada); opção 2 = WhatsApp em tudo.
 
 ## Armadilhas / o que já deu errado
@@ -61,3 +62,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | mourao3: site abre só com as duas portas; a escolha mostra só o conteúdo de empresa ou de paciente | fim da tarefa |
 | 2026-12-02 | B | mourao3: tirou "Brasília" do topo; rodapé com os 2 Instagrams (empresas e medicamentos) | fim da tarefa |
 | 2026-12-02 | B | mourao2: WhatsApp corrigido para (61) 99258-8450 (estava sem o 9). Pendências da cliente e aprovação: AGUARDANDO | fim da tarefa |
+| 2026-12-02 | B | Mourão: cliente escolheu a opção 3 (mourao3); opções 1 e 2 deixam de ser trabalhadas | fim da tarefa |
