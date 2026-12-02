@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<script>(function(d,h){d.classList.add("js");if(h==="#empresa")d.setAttribute("data-lado","emp");else if(h==="#paciente")d.setAttribute("data-lado","pac");})(document.documentElement,location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mourão Advocacia · Assessoria de Empresas e Direito à Saúde</title>
 <meta name="description" content="Assessoria jurídica para empresas (contratos, sociedade, marca, licitações e cobrança) e Direito à Saúde: medicamentos de alto custo. Brasília/DF.">
@@ -547,6 +548,51 @@ body{background:#fff}
 .portas-visiveis .barra,.portas-visiveis .flutua{transform:translateY(140%);opacity:0;pointer-events:none}
 .flutua{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s}
 @media (prefers-reduced-motion:reduce){.porta,.porta > *,.porta-ico{transition:none}}
+
+/* ============ ESCOLHA: SÓ APARECE O QUE INTERESSA ============ */
+.porta-wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:#fff;color:#1f9d55;text-decoration:none;transition:border-color .25s,transform .25s}
+.porta-wa:hover{border-color:#1f9d55;transform:translateY(-2px)}
+.porta-wa .wa{width:20px;height:20px}
+.porta-wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.porta-acoes{flex-direction:row;align-items:center;gap:10px}
+.porta-acoes .escolhe{flex:1;width:auto;gap:12px}
+.escolhe svg{width:18px;height:18px;flex:none;transition:transform .3s}
+.escolhe:hover svg{transform:translateX(4px)}
+.js .porta{cursor:pointer}
+.barra .longo{display:none}
+@media (min-width:600px){
+  .porta-wa{width:auto;height:auto;border:0;border-radius:0;background:none;padding:6px 2px;color:var(--ink);font:600 14px/1 var(--sans);border-bottom:1px solid var(--line)}
+  .porta-wa:hover{transform:none;border-color:#1f9d55}
+  .porta-wa .wa{width:17px;height:17px;color:#1f9d55}
+  .porta-wa span{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+  .porta-acoes .escolhe{flex:none}
+}
+/* antes da escolha: só as duas portas */
+.js .hero > .wrap{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.js .portal{flex:1;display:flex;flex-direction:column;justify-content:center}
+.js:not([data-lado]) main,
+.js:not([data-lado]) .atalhos,
+.js:not([data-lado]) .fim > .wrap > :is(.mono,h2,p,.acoes){display:none}
+/* depois da escolha: só o lado escolhido */
+.js[data-lado=emp] [data-sec=pac],.js[data-lado=pac] [data-sec=emp]{display:none}
+.js[data-lado] main{display:flex;flex-direction:column}
+.js[data-lado=emp] #areas{order:1}.js[data-lado=emp] #diagnostico{order:2}.js[data-lado=emp] .para{order:3}.js[data-lado=emp] #duvidas{order:4}.js[data-lado=emp] #instagram{order:5}
+.js[data-lado=pac] #saude{order:1}.js[data-lado=pac] .caminho{order:2}.js[data-lado=pac] #diagnostico{order:3}.js[data-lado=pac] #pacientes{order:4}.js[data-lado=pac] #medicamentos{order:5}
+.js:not([data-lado]) .fim{padding-top:20px}
+.js:not([data-lado]) .rodape{margin-top:0;border-top:0}
+.js[data-lado] .abas{display:none}
+.js[data-lado] main > *{animation:revela .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes revela{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+/* a porta escolhida fica marcada; a outra continua lá para trocar */
+.js[data-lado=emp] .p-pac > *,.js[data-lado=pac] .p-emp > *{opacity:.45;transition:opacity .4s}
+.js[data-lado=emp] .p-pac:hover > *,.js[data-lado=pac] .p-emp:hover > *{opacity:1}
+.js[data-lado=emp] .p-emp .escolhe,.js[data-lado=pac] .p-pac .escolhe{box-shadow:0 0 0 3px #fff,0 0 0 4px var(--gold)}
+.atalhos a.ativo{background:var(--ink);color:#fff}
+.js[data-lado] .barra{grid-template-columns:1fr}
+.js[data-lado=emp] .barra .b-pac,.js[data-lado=pac] .barra .b-emp{display:none}
+.js[data-lado] .barra .curto{display:none}
+.js[data-lado] .barra .longo{display:inline}
+@media (prefers-reduced-motion:reduce){.js[data-lado] main > *{animation:none}}
 </style>
 </head>
 <body>
@@ -595,8 +641,8 @@ body{background:#fff}
           <h2 id="porta-emp">Assessoria jurídica para a sua empresa <em>crescer com segurança.</em></h2>
           <p class="porta-lista">Contratos <i>·</i> Sociedade <i>·</i> Marca <i>·</i> Licitações <i>·</i> Cobrança</p>
           <div class="porta-acoes">
-            <a class="btn btn-gold" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Falar sobre minha empresa</span></a>
-            <a class="porta-link" href="#areas">Ver serviços <i aria-hidden="true">→</i></a>
+            <a class="btn btn-gold escolhe" href="#areas" data-escolhe="emp"><span>Sou empresa</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="porta-wa" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Falar direto no WhatsApp sobre a minha empresa"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>ou fale direto no WhatsApp</span></a>
           </div>
           <p class="porta-pe">Atendimento presencial em Brasília e online para todo o país.</p>
         </article>
@@ -611,8 +657,8 @@ body{background:#fff}
           <h2 id="porta-pac">Medicamentos de alto custo, <em>do pedido até a sua casa.</em></h2>
           <p class="porta-lista">Plano de saúde <i>·</i> SUS <i>·</i> Doenças raras</p>
           <div class="porta-acoes">
-            <a class="btn btn-escuro" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Falar sobre um medicamento</span></a>
-            <a class="porta-link" href="#saude">Como funciona <i aria-hidden="true">→</i></a>
+            <a class="btn btn-escuro escolhe" href="#saude" data-escolhe="pac"><span>Sou paciente ou familiar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="porta-wa" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener" aria-label="Falar direto no WhatsApp sobre um medicamento"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>ou fale direto no WhatsApp</span></a>
           </div>
           <p class="porta-pe">Pioneiros no Skyclarys e no Givinostat.</p>
         </article>
@@ -620,7 +666,7 @@ body{background:#fff}
     </div>
   </div>
 </header>
-<nav class="atalhos" aria-label="Atalhos"><div><a href="#areas">Empresas</a><a href="#saude">Medicamentos</a></div></nav>
+<nav class="atalhos" aria-label="Trocar de caminho"><div><a href="#areas" data-escolhe="emp">Empresas</a><a href="#saude" data-escolhe="pac">Medicamentos</a></div></nav>
 
 <main>
 <section class="diag" id="diagnostico" data-wa="5561992588450" aria-labelledby="diag-titulo">
@@ -702,7 +748,7 @@ body{background:#fff}
 </section>
 
 
-<section class="para">
+<section data-sec="emp" class="para">
   <div class="wrap cols">
     <div class="surge">
       <h2>Para quem empreende e quer <em>decidir com segurança.</em></h2>
@@ -715,7 +761,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="empresas" id="areas">
+<section data-sec="emp" class="empresas" id="areas">
   <svg class="ghost" viewBox="0 0 530 600" fill="#f0cd7a" aria-hidden="true"><use href="#m"/></svg>
   <div class="wrap">
     <div class="cols">
@@ -752,7 +798,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="faq" id="duvidas">
+<section data-sec="emp" class="faq" id="duvidas">
   <div class="wrap cols">
     <div class="surge">
       <h2>Dúvidas de quem <em>empreende</em></h2>
@@ -771,7 +817,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="insta" id="instagram">
+<section data-sec="emp" class="insta" id="instagram">
   <div class="wrap">
     <div class="insta-head surge">
       <div>
@@ -796,7 +842,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="nomes" id="saude" aria-label="Direito à Saúde">
+<section data-sec="pac" class="nomes" id="saude" aria-label="Direito à Saúde">
   <div class="wrap saude-abre surge">
     <p class="tag">Direito à Saúde</p>
     <h2>A área em que construímos o nosso nome: <em class="gold-text">medicamentos de alto custo.</em></h2>
@@ -828,7 +874,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="caminho">
+<section data-sec="pac" class="caminho">
   <div class="wrap cols">
     <div class="surge">
       <h2>Conhecemos cada etapa do caminho de um <em>medicamento de alto custo.</em></h2>
@@ -850,7 +896,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="pacientes" id="pacientes">
+<section data-sec="pac" class="pacientes" id="pacientes">
   <div class="wrap cols">
     <div class="surge">
       <h2>Para pacientes e <em>famílias</em></h2>
@@ -874,7 +920,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="noticias" id="medicamentos">
+<section data-sec="pac" class="noticias" id="medicamentos">
   <div class="wrap">
     <div class="surge">
       <h2 class="largo">Os medicamentos que acompanhamos <em>de perto.</em></h2>
@@ -931,10 +977,10 @@ body{background:#fff}
   <div class="wrap">
     <svg class="mono" viewBox="0 0 530 600" aria-hidden="true"><use href="#m" fill="url(#ouro)"/><use class="brilho" href="#m" fill="url(#reflexo)"/></svg>
     <h2>Como podemos <em class="gold-text">ajudar você?</em></h2>
-    <p>Conte em poucas linhas o que a sua empresa precisa, ou qual medicamento foi negado. Respondemos com os próximos passos.</p>
+    <p><span data-sec="emp">Conte em poucas linhas o que a sua empresa precisa.</span> <span data-sec="pac">Conte qual medicamento foi negado ou atrasou.</span> Respondemos com os próximos passos.</p>
     <div class="acoes">
-      <a class="btn btn-gold" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20falar%20sobre%20a%20assessoria%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Falar sobre a minha empresa</a>
-      <a class="btn btn-ghost" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20sou%20paciente%20%28ou%20familiar%29.%20Preciso%20de%20ajuda%20com%20um%20medicamento." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Sou paciente ou familiar</a>
+      <a class="btn btn-gold" data-sec="emp" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20falar%20sobre%20a%20assessoria%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Falar sobre a minha empresa</a>
+      <a class="btn btn-ghost" data-sec="pac" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20sou%20paciente%20%28ou%20familiar%29.%20Preciso%20de%20ajuda%20com%20um%20medicamento." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Sou paciente ou familiar</a>
     </div>
     <div class="rodape">
       <a class="logo" href="#"><svg viewBox="0 0 530 600" fill="url(#ouro)"><use href="#m"/></svg><span><b>MOURÃO</b><small>ADVOCACIA</small></span></a>
@@ -947,7 +993,7 @@ body{background:#fff}
   </div>
 </footer>
 
-<nav class="barra" aria-label="Fale pelo WhatsApp"><a class="b-emp" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Empresas</span></a><a class="b-pac" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Medicamentos</span></a></nav>
+<nav class="barra" aria-label="Fale pelo WhatsApp"><a class="b-emp" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20quero%20saber%20mais%20sobre%20a%20assessoria%20jur%C3%ADdica%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="curto">Empresas</span><span class="longo">Falar sobre minha empresa</span></a><a class="b-pac" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20preciso%20de%20ajuda%20para%20conseguir%20um%20medicamento%20de%20alto%20custo." target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="curto">Medicamentos</span><span class="longo">Falar sobre um medicamento</span></a></nav>
 <a class="flutua" href="https://wa.me/5561992588450?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Mour%C3%A3o%20Advocacia%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Fale conosco</span></a>
 <script>
 (function () {
@@ -1018,6 +1064,35 @@ body{background:#fff}
 <script>
 (function(){var p=document.querySelector('.portas');if(!p||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){document.body.classList.toggle('portas-visiveis',e[0].isIntersecting)},{rootMargin:'0px 0px -35% 0px'}).observe(p);})();
+</script>
+<script>
+(function(){
+  var d=document.documentElement, flutua=document.querySelector('.flutua'), flutuaPadrao=flutua&&flutua.href;
+  var alvo={emp:'areas',pac:'saude'}, hash={emp:'#empresa',pac:'#paciente'};
+  function ladoDoHash(h){
+    if(h==='#empresa')return 'emp'; if(h==='#paciente')return 'pac';
+    var el=h&&h.length>1&&document.getElementById(h.slice(1)), sec=el&&el.closest('[data-sec]');
+    return sec?sec.getAttribute('data-sec'):null;
+  }
+  function aplica(lado,rolar){
+    if(lado)d.setAttribute('data-lado',lado); else d.removeAttribute('data-lado');
+    var aba=document.getElementById(lado==='pac'?'aba-pac':'aba-emp'); if(aba&&lado)aba.checked=true;
+    document.querySelectorAll('.atalhos [data-escolhe]').forEach(function(a){a.classList.toggle('ativo',a.getAttribute('data-escolhe')===lado)});
+    var wa=lado&&document.querySelector('.p-'+lado+' .porta-wa'); if(flutua)flutua.href=wa?wa.href:flutuaPadrao;
+    if(rolar&&lado){var t=document.getElementById(alvo[lado]); requestAnimationFrame(function(){t.scrollIntoView({behavior:'smooth',block:'start'})});}
+  }
+  function escolhe(lado){ if(location.hash!==hash[lado])history.pushState(null,'',hash[lado]); aplica(lado,true); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-escolhe]');
+    if(a){e.preventDefault(); escolhe(a.getAttribute('data-escolhe')); return;}
+    var porta=e.target.closest('.porta');
+    if(porta&&!e.target.closest('a')){escolhe(porta.classList.contains('p-pac')?'pac':'emp'); return;}
+    var ancora=e.target.closest('a[href^="#"]');
+    if(ancora){var l=ladoDoHash(ancora.getAttribute('href')); if(l&&l!==d.getAttribute('data-lado'))aplica(l,false);}
+  });
+  window.addEventListener('popstate',function(){var l=ladoDoHash(location.hash); aplica(l,false); if(!l)window.scrollTo({top:0,behavior:'smooth'});});
+  aplica(d.getAttribute('data-lado')||ladoDoHash(location.hash),false);
+})();
 </script>
 </body>
 </html>

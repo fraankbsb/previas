@@ -21,6 +21,7 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] Mourão Advocacia: opção 3 (`mourao3/`) = modelo branco da cliente + Direito à Saúde
 - [x] mourao3: diagnóstico de 1 minuto (empresa e paciente) e links conferidos
 - [x] mourao3: topo virou "portal duplo" (empresas e medicamentos lado a lado, mesmo peso), atalho fixo e barra dupla no celular
+- [x] mourao3: "escolha o seu caminho": o site abre só com as duas portas; ao escolher, aparece só o conteúdo daquele público
 - [ ] Mourão Advocacia: aplicar o próximo feedback na opção escolhida  ← PRÓXIMA
 
 ## Próximo passo exato
@@ -38,6 +39,7 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 ## Armadilhas / o que já deu errado
 - As pastas dos clientes (`fnkSites/<Ramo>/...`) e o `CLIENTES.md` NÃO estão no git; só a saída gerada fica aqui.
 - O Instagram sem login não mostra o link da bio nem a API de perfil.
+- mourao3: cada seção tem `data-sec="emp"` ou `data-sec="pac"`; seção nova PRECISA desse atributo, senão some antes da escolha (main fica escondido até escolher). A ordem de cada lado é por CSS `order` (bloco ESCOLHA no fim do <style>). Links diretos: `#empresa` e `#paciente`. Sem JS tudo aparece.
 - mourao3: a barra do celular e o botão flutuante somem enquanto as portas do topo estão na tela (IntersectionObserver). Com o painel do navegador oculto o observer não atualiza: testar com rolagem real + screenshot.
 
 ## Comandos úteis
@@ -55,3 +57,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | mourao3: topo com 2 botões iguais (empresas / medicamentos), sem o link de 1 minuto | fim da tarefa |
 | 2026-12-02 | B | mourao3: topo "portal duplo" com as duas áreas em destaque igual + atalho fixo + barra dupla | fim da tarefa |
 | 2026-12-02 | B | mourao3: frase do topo falando como "nós" (sem citar a Dra. Priscila) | fim da tarefa |
+| 2026-12-02 | B | mourao3: site abre só com as duas portas; a escolha mostra só o conteúdo de empresa ou de paciente | fim da tarefa |
