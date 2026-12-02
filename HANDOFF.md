@@ -54,3 +54,4 @@ e dar commit + push aqui em `previas`. A lista do que pedir está em `fnkSites/C
 | 2026-12-02 | B | mourao3: diagnóstico de 1 minuto + cartões ligados aos posts reais do @mouraoassessoriaadv | fim da tarefa |
 | 2026-12-02 | B | mourao3: topo com 2 botões iguais (empresas / medicamentos), sem o link de 1 minuto | fim da tarefa |
 | 2026-12-02 | B | mourao3: topo "portal duplo" com as duas áreas em destaque igual + atalho fixo + barra dupla | fim da tarefa |
+| 2026-12-02 | B | mourao3: frase do topo falando como "nós" (sem citar a Dra. Priscila) | fim da tarefa |
