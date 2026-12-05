@@ -5,7 +5,7 @@
 
 ## Status
 - Última conta: B
-- Atualizado em: 2026-12-04
+- Atualizado em: 2026-12-05
 - Branch: main
 - Estado: ETAPA-CONCLUÍDA
 
@@ -25,13 +25,10 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] mourao2: WhatsApp com o 9 (5561992588450)
 - [x] Mourão: cliente APROVOU (04/12/2026). Preço: R$ 499 + R$ 49,90/mês (hospedagem, manutenção e alterações)
 - [x] mourao3: galeria "histórias" com as 8 artes dos pacientes (só no caminho de medicamentos) + balão de conversa após 20 s
-- [ ] Mourão: domínio mouraoadv.adv.br no CPF dela (Frank registra; falta a data de nascimento dela) e publicar  ← PRÓXIMA
+- [x] Mourão: site no ar em https://mouraoadv.adv.br (VPS Linode, repo fraankbsb/fnksites-mourao-advocacia); `mourao3/` tirada daqui em 05/12/2026
 
 ## Próximo passo exato
-Mourão: o Frank está registrando **mouraoadv.adv.br** no Registro.br, no CPF da Dra. Priscila (falta a data de nascimento dela; NÃO pesquisar, ela manda).
-Com o domínio registrado: `PREVIA: False` no `build.py`, publicar no VPS Linode (mesmo do Team Campos) com https, e tirar `mourao3/` daqui.
-Outras mudanças: ajustar `fnkSites/Advogados/Mourao Advocacia 3/src/index.html` (e o topo do `build.py`), rodar `python build.py` e dar commit + push aqui em `previas`.
-Na aprovação final: `PREVIA: False` no `build.py` (tira a faixa e o noindex) e publicar no domínio dela.
+Nenhuma prévia pendente. Mourão Advocacia agora é mantida no repo `fraankbsb/fnksites-mourao-advocacia` (publica sozinho na VPS a cada push); não gerar mais prévia dela aqui.
 
 ## Decisões tomadas (não reabrir)
 - Prévia em GitHub Pages com noindex; domínio só depois da aprovação.
@@ -71,3 +68,4 @@ Na aprovação final: `PREVIA: False` no `build.py` (tira a faixa e o noindex) e
 | 2026-12-02 | B | Mourão: cliente escolheu a opção 3 (mourao3); opções 1 e 2 deixam de ser trabalhadas | fim da tarefa |
 | 2026-12-02 | B | Mourão: opções 1 e 2 tiradas do ar e guardadas em Advogados/_arquivo; só a mourao3 continua | fim da tarefa |
 | 2026-12-04 | B | Mourão aprovou; mourao3 ganhou galeria das histórias dos pacientes e balão de conversa | fim da tarefa |
+| 2026-12-05 | B | Mourão no ar em https://mouraoadv.adv.br; prévia `mourao3/` removida | fim da tarefa |
