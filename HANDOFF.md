@@ -5,7 +5,7 @@
 
 ## Status
 - Última conta: B
-- Atualizado em: 2026-12-02
+- Atualizado em: 2026-12-04
 - Branch: main
 - Estado: ETAPA-CONCLUÍDA
 
@@ -23,16 +23,19 @@ Cada pasta aqui é GERADA pelo `build.py` do cliente em `fnkSites/<Ramo>/<Client
 - [x] mourao3: topo virou "portal duplo" (empresas e medicamentos lado a lado, mesmo peso), atalho fixo e barra dupla no celular
 - [x] mourao3: "escolha o seu caminho": o site abre só com as duas portas; ao escolher, aparece só o conteúdo daquele público
 - [x] mourao2: WhatsApp com o 9 (5561992588450)
-- [ ] Mourão Advocacia: AGUARDAR a cliente aprovar e responder as pendências (CLIENTES.md seção 4). Não mexer até o Frank trazer a resposta  ← PRÓXIMA
+- [x] Mourão: cliente APROVOU (04/12/2026). Preço: R$ 499 + R$ 49,90/mês (hospedagem, manutenção e alterações)
+- [x] mourao3: galeria "histórias" com as 8 artes dos pacientes (só no caminho de medicamentos) + balão de conversa após 20 s
+- [ ] Mourão: domínio mouraoadv.adv.br no CPF dela (Frank registra; falta a data de nascimento dela) e publicar  ← PRÓXIMA
 
 ## Próximo passo exato
-Mourão: AGUARDAR a cliente aprovar a opção 3 e responder as pendências (`fnkSites/CLIENTES.md`, seção 4). Não mexer até o Frank trazer a resposta.
-Quando vier: ajustar `fnkSites/Advogados/Mourao Advocacia 3/src/index.html` (e o topo do `build.py`), rodar `python build.py` e dar commit + push aqui em `previas`.
+Mourão: o Frank está registrando **mouraoadv.adv.br** no Registro.br, no CPF da Dra. Priscila (falta a data de nascimento dela; NÃO pesquisar, ela manda).
+Com o domínio registrado: `PREVIA: False` no `build.py`, publicar no VPS Linode (mesmo do Team Campos) com https, e tirar `mourao3/` daqui.
+Outras mudanças: ajustar `fnkSites/Advogados/Mourao Advocacia 3/src/index.html` (e o topo do `build.py`), rodar `python build.py` e dar commit + push aqui em `previas`.
 Na aprovação final: `PREVIA: False` no `build.py` (tira a faixa e o noindex) e publicar no domínio dela.
 
 ## Decisões tomadas (não reabrir)
 - Prévia em GitHub Pages com noindex; domínio só depois da aprovação.
-- Mourão: sem fotos de pacientes (crianças); só os primeiros nomes que o próprio escritório publicou.
+- Mourão: fotos dos pacientes LIBERADAS pela cliente em 04/12/2026 (antes era só nomes). Usar só as artes que o @mourao_adv já publicou, cada uma ligada ao post.
 - Mourão: opção 3 segue a paleta branca que a cliente escolheu; a saúde nunca sai do site (pedido dela).
 - mourao3: as duas áreas (empresas e medicamentos) têm SEMPRE o mesmo peso visual e aparecem juntas na primeira tela, no celular e no computador (pedido da cliente).
 - Mourão: a cliente ESCOLHEU A OPÇÃO 3 (mourao3, pasta `Mourao Advocacia 3`) em 02/12/2026. Daqui em diante, só mexer nela.
@@ -44,6 +47,7 @@ Na aprovação final: `PREVIA: False` no `build.py` (tira a faixa e o noindex) e
 - O Instagram sem login não mostra o link da bio nem a API de perfil.
 - NÃO rodar o `build.py` das pastas em `Advogados/_arquivo/`: ele recria `previas/mourao-advocacia` ou `previas/mourao2` e põe a opção antiga no ar de novo.
 - mourao3: cada seção tem `data-sec="emp"` ou `data-sec="pac"`; seção nova PRECISA desse atributo, senão some antes da escolha (main fica escondido até escolher). A ordem de cada lado é por CSS `order` (bloco ESCOLHA no fim do <style>). Links diretos: `#empresa` e `#paciente`. Sem JS tudo aparece.
+- mourao3: balão de conversa abre 1x por sessão após 20 s, só se a pessoa ainda não clicou em nenhum link do WhatsApp. Para testar: `mostraBalao()` no console.
 - mourao3: a barra do celular e o botão flutuante somem enquanto as portas do topo estão na tela (IntersectionObserver). Com o painel do navegador oculto o observer não atualiza: testar com rolagem real + screenshot.
 
 ## Comandos úteis
@@ -66,3 +70,4 @@ Na aprovação final: `PREVIA: False` no `build.py` (tira a faixa e o noindex) e
 | 2026-12-02 | B | mourao2: WhatsApp corrigido para (61) 99258-8450 (estava sem o 9). Pendências da cliente e aprovação: AGUARDANDO | fim da tarefa |
 | 2026-12-02 | B | Mourão: cliente escolheu a opção 3 (mourao3); opções 1 e 2 deixam de ser trabalhadas | fim da tarefa |
 | 2026-12-02 | B | Mourão: opções 1 e 2 tiradas do ar e guardadas em Advogados/_arquivo; só a mourao3 continua | fim da tarefa |
+| 2026-12-04 | B | Mourão aprovou; mourao3 ganhou galeria das histórias dos pacientes e balão de conversa | fim da tarefa |
